@@ -1,105 +1,99 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Yeo Unhyeok — Undergraduate AI Researcher" src="./assets/header-dark.svg" width="100%" />
+  </picture>
+</p>
 
-# Yeo Unhyeok · 여운혁
+<p align="center">
+  <a href="https://yeoun.org"><img src="https://img.shields.io/badge/Blog-yeoun.org-111827?style=for-the-badge" alt="Blog" /></a>
+  <a href="mailto:yeopeter1031@hansung.ac.kr"><img src="https://img.shields.io/badge/Email-hansung.ac.kr-4F46E5?style=for-the-badge" alt="Email" /></a>
+  <a href="https://solved.ac/profile/yeopeter1031"><img src="https://img.shields.io/badge/Solved.ac-Platinum_V-0D9488?style=for-the-badge" alt="Solved.ac Platinum V" /></a>
+</p>
 
-**3D Vision · MLOps · Infrastructure**
+<br />
 
-한성대학교 AI응용학과 · Visual Intelligence Lab. 학부연구생
+## About
 
-[Blog](https://yeoun.org) ·
-[Email](mailto:yeopeter1031@hansung.ac.kr) ·
-[GitHub](https://github.com/yeounhyeok) ·
-[Solved.ac](https://solved.ac/profile/yeopeter1031)
+<h3>Undergraduate Intern at <a href="https://sites.google.com/view/hs-vilab">Visual Intelligence Lab.</a>, Hansung Univ.</h3>
 
-</div>
+Advisor: **Prof. Heeseok Oh** · B.S. in AI Applications *(2023 – Present)* · GPA **4.38 / 4.5**
 
-<br>
+Exploring **3D Gaussian Splatting** and **Adversarial Robustness**.
 
-## 👋 About
+<br />
 
-**3D Vision 연구와 AI 시스템 엔지니어링**에 관심이 있습니다.
-모델 설계에서 나아가 **API · 인프라 · 물리 디바이스까지 연결해 실제로 동작하는 시스템**을 만드는 것을 좋아합니다.
+## Selected Projects
 
-* 🎓 **한성대학교 AI응용학과** · 2023 – Present
-* 🔬 **Visual Intelligence Lab. Undergraduate Intern** · 2026.03 – Present
-* 🧠 **Research:** 3D Gaussian Splatting · 3D Reconstruction & Editing · Generative Models
-* ⚙️ **Engineering:** MLOps · AI Serving · Hybrid Cloud · Resource-Constrained Systems
-* 📚 **GPA:** 4.38 / 4.5
+<h3>Face Guard AI <sub>· Private (repo link soon)</sub></h3>
 
-<br>
+공개 얼굴 사진의 딥페이크 악용 방지(압축·축소 후 신원 보호) 연구 및 로컬 앱 프로토타입.  
+**Role:** 게시 조건 반영 학습 파이프라인 · 생성기 학습·변환 · 배포  
+`2026 대학연합 HSP 경진대회 우수상 (Team A.P.I)` · `2026 기업연계 AI캡스톤디자인 1위`
 
-## 📊 Problem Solving
+<br />
 
-**백준 Problem Solving - Solved.ac Platinum V**
+<h3><a href="https://github.com/donghee-ai/PAI">PAI</a> <sub>· Physical AI</sub></h3>
 
-<a href="https://solved.ac/profile/yeopeter1031">
-  <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=yeopeter1031" alt="Solved.ac profile" width="350">
-</a>
+자연어로 지시하는 양팔 SO-101 쓰레기 수거 로봇 *(Vision · Language · Action 통합)*.  
+**Role:** Vision 파이프라인(23 commits) — USB 카메라 단일 소유, YOLO 장면 인식, ZMQ/WebSocket 스레드 분리 중계, 멀티카메라 워커, Docker/MPS 지원
 
-<br>
+<br />
 
-## 🔬 Research
+<h3><a href="https://github.com/HSU-Applied-AI/hsutaxi">이어부기 (hsutaxi)</a> <sub>· <a href="https://hsutaxi.site">Live</a></sub></h3>
 
-### [Visual Intelligence Lab.](https://sites.google.com/view/hs-vilab) · Hansung University
+한성대 학생총회 택시비 매칭 플랫폼 — **가입 591명 · 매칭 298건(약 620만 원) · API 12.97만 건 · 5xx/429 0건 · 비용 $0.288** *(2026-12-29 기준)*.  
+**Role:** AWS 서버리스(Terraform) · OIDC 무키 3분대 무중단 CI/CD · CloudFront 공용 캐시 · 접속 대기 화면 및 운영 안정화
 
-**Undergraduate Intern · 2026.03 – Present**
-_Advisor: **Prof. Heeseok Oh**_
+<br />
 
-* 3D Gaussian Splatting
-* 실험 파이프라인 구축, 최적화
-* 4× RTX PRO 6000 Blackwell 연구 서버의 CUDA/PyTorch 개발 환경 표준화
-  → [CUDA 13 Development Container](https://github.com/yeounhyeok/cuda13_dev_container)
+<h3><a href="https://github.com/yeounhyeok/sudoku-grpo-slm">sudoku-grpo-slm</a> <sub>· LLM RL</sub></h3>
 
-<br>
+Qwen3.5-2B에 SFT 없이 R1-Zero 방식 GRPO 강화학습 적용 — `test_id` 24k 예산 기준 **18.8% → 39.3%** *(medium 21.3% → 63.5%)*.
 
-## 🚀 Selected Projects
+<br />
 
-| Project                                                                         | Description                                                                                            |
-| :------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------- |
-| **[MOA Platform](https://github.com/MOA-Crew/iac)**                             | 산학협력 개발자 팀 매칭 플랫폼 · AWS 인프라, Terraform/Ansible 자동화, GitHub OIDC 기반 배포 파이프라인 및 Spring Boot API 개발       |
-| **[PAI-Vision](https://github.com/hsu-pai/PAI-Vision)**                         | Physical AI Vision Pipeline · YOLO 기반 scene perception과 LeRobot 연동, SmolVLA · GR00T · ACT 학습/파인튜닝      |
-| **[Hybrid Cloud Homelab](https://github.com/yeounhyeok/Yeoun-Homelab-IaC)**     | 개인 서비스용 OCI ARM + 저전력 홈서버 기반 Hybrid Cloud · Ansible, Docker, WireGuard/Tailscale, NFS 및 Self-hosted AI/MCP 인프라 |
-| **[OpenClaw Physical Hand](https://github.com/yeounhyeok/openclaw-IoT-system)** | Arduino Uno R4 · Home Assistant · OpenClaw를 연동한 센서/서보 기반 Physical Agent 시스템                            |
+## Honors & Awards
 
-<br>
+| Year | Award | Detail |
+| :---: | :--- | :--- |
+| **2026** | **우수상** | 2026 대학연합 HSP 경진대회 · Team **A.P.I** *(Face Guard AI)* |
+| **2026** | **1위** | 기업연계 AI캡스톤디자인 *(Face Guard AI)* |
+| **2026** | **Top ~7% (19 / 261)** | [AI·SW중심대학 디지털 경진대회 AI부문](https://dacon.io/competitions/official/236694/leaderboard) · [Code](https://github.com/YONGJI04/2026-sw-univ-competition-ai) |
+| **2026** | **단대최우수장학금** | 2023 우수한성역량장학금 |
+| **2021** | **특별상** | [공개SW 개발자대회 학생부문](https://github.com/yeounhyeok/FacialRecognition-for-AutoClassroom) |
 
-## 🌱 Open Source
+<br />
 
-| Project                                                                       | Contribution                                                                                                                      |    Status    |
-| :---------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------- | :----------: |
-| **[HKUDS/nanobot](https://github.com/HKUDS/nanobot)**                         | Codex provider의 stream idle timeout 설정 일관성 개선 · [#4018](https://github.com/HKUDS/nanobot/pull/4018)                               | ✅ **Merged** |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | Unicode-aware response ending detection 및 regression tests 추가 · [#70138](https://github.com/NousResearch/hermes-agent/pull/70138) |  🟡 **Open** |
+## Open Source
 
-<br>
+- **[HKUDS/nanobot#4018](https://github.com/HKUDS/nanobot/pull/4018)** `Merged` — Codex stream idle timeout 일관성 개선
+- **[NousResearch/hermes-agent#70138](https://github.com/NousResearch/hermes-agent/pull/70138)** `Open` — Unicode-aware response ending detection & regression tests
 
-## 🏆 Honors & Awards
+<br />
 
-|   Year   | Recognition                  | Detail                                                                                                                                                                                                     |
-| :------: | :--------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **2026** | **Top ~7% · 19 / 261 teams** | [AI·SW중심대학 디지털 경진대회 AI부문](https://dacon.io/competitions/official/236694/leaderboard) · AI Agent Behavior Inference · Team **Applied AI** · [Code](https://github.com/YONGJI04/2026-sw-univ-competition-ai) |
-| **2026** | **단대최우수장학금**                 |                                                                                                                                                                                             |
-| **2023** | **우수한성역량장학금**                |                                                                                                                                                                                         |
-| **2021** | **특별상**                      | [공개SW 개발자대회 학생부문 · OpenCV 기반 지능형 출결 시스템](https://github.com/yeounhyeok/FacialRecognition-for-AutoClassroom)                                                                                                |
+## Core Stack
 
-<br>
+**Research**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-## 🛠️ Tech Stack
+**Systems**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-| Category                  | Technologies                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| :------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Languages**             | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=Python\&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=c%2B%2B\&logoColor=white) |
-| **AI & Vision**           | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=PyTorch\&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square\&logo=nvidia\&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square\&logo=HuggingFace\&logoColor=black) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=OpenCV\&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square\&logo=YOLO\&logoColor=white)                             |
-| **Backend & Integration** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=FastAPI\&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square\&logo=Spring-Boot\&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=PostgreSQL\&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square\&logo=socketdotio\&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square\&logo=anthropic\&logoColor=white) |
-| **Infra & DevOps**        | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=Docker\&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square\&logo=Terraform\&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square\&logo=Ansible\&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=NGINX\&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=GitHub-Actions\&logoColor=white)      |
-| **Cloud**                 | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonwebservices\&logoColor=white) ![OCI](https://img.shields.io/badge/OCI-F80000?style=flat-square\&logo=Oracle\&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square\&logo=Cloudflare\&logoColor=white)                                                                                                                                                                                                                                        |
-| **Observability**         | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square\&logo=Prometheus\&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square\&logo=Grafana\&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-F5A623?style=flat-square\&logo=Grafana\&logoColor=white)                                                                                                                                                                                                                                       |
-| **Network & Security**    | ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square\&logo=WireGuard\&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square\&logo=Tailscale\&logoColor=white) ![Authentik](https://img.shields.io/badge/Authentik-FF4B4B?style=flat-square\&logo=authentik\&logoColor=white)                                                                                                                                                                                                                        |
-| **Embedded & IoT**        | ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square\&logo=Arduino\&logoColor=white) ![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square\&logo=Home-Assistant\&logoColor=white)                                                                                                                                                                                                                                                                                                                              |
+<br />
 
-<br>
+---
 
-## 📫 Contact
-
-* 📧 **Academic:** [yeopeter1031@hansung.ac.kr](mailto:yeopeter1031@hansung.ac.kr)
-* 📧 **Personal:** [yeopeter1031@naver.com](mailto:yeopeter1031@naver.com)
-* 🌐 **Blog:** [yeoun.org](https://yeoun.org)
+<p align="center">
+  <sub>More: <a href="https://github.com/MOA-Crew/iac">MOA Platform</a> · <a href="https://github.com/yeounhyeok/Yeoun-Homelab-IaC">Hybrid Cloud Homelab</a></sub><br />
+  <sub><a href="https://yeoun.org">yeoun.org</a> · <a href="mailto:yeopeter1031@hansung.ac.kr">yeopeter1031@hansung.ac.kr</a></sub>
+</p>
