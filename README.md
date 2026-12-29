@@ -31,6 +31,13 @@ Interests: **3D Vision** · **Generative Models** · **Adversarial Robustness** 
 
 <br />
 
+## Research & Manuscripts
+
+- **3D Gaussian Splatting Editing** `Under Review` — Co-author *(2nd)* · Optimization & experiments
+- **Adversarial Deepfake Protection** `In Preparation` — *Face Guard AI* · Analysis & evaluation
+
+<br />
+
 ## Selected Projects
 
 <table width="100%">
