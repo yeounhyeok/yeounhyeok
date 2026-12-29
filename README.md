@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=93C5FD&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=34&amp;lines=3D+Gaussian+Splatting+%26+Multi-View+Consistency;Adversarial+Robustness+%C2%B7+Face+Guard+AI;Physical+AI+%C2%B7+Real-time+Vision+Systems" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=4338CA&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=34&amp;lines=3D+Gaussian+Splatting+%26+Multi-View+Consistency;Adversarial+Robustness+%C2%B7+Face+Guard+AI;Physical+AI+%C2%B7+Real-time+Vision+Systems" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=93C5FD&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=34&amp;lines=3D+Gaussian+Splatting+%26+Multi-View+Consistency;Adversarial+Robustness+%C2%B7+Face+Guard+AI;Physical+AI+%C2%B7+Real-time+Vision+Systems" alt="Research focus" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=93C5FD&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=34&amp;lines=3D+Gaussian+Splatting+%26+Multi-View+Consistency;Adversarial+Robustness+%C2%B7+Face+Guard+AI;Generative+Models+%C2%B7+Physical+AI" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=4338CA&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=34&amp;lines=3D+Gaussian+Splatting+%26+Multi-View+Consistency;Adversarial+Robustness+%C2%B7+Face+Guard+AI;Generative+Models+%C2%B7+Physical+AI" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=93C5FD&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=34&amp;lines=3D+Gaussian+Splatting+%26+Multi-View+Consistency;Adversarial+Robustness+%C2%B7+Face+Guard+AI;Generative+Models+%C2%B7+Physical+AI" alt="Research focus" />
   </picture>
 </p>
 
@@ -26,7 +26,8 @@
 
 <h3>Undergraduate Intern at <a href="https://sites.google.com/view/hs-vilab">Visual Intelligence Lab.</a>, Hansung Univ.</h3>
 
-Advisor: **Prof. Heeseok Oh** · B.S. in AI Applications *(2023–)* · GPA **4.38 / 4.5**
+Advisor: **Prof. Heeseok Oh** · B.S. in AI Applications *(2023–)* · GPA **4.38 / 4.5**  
+Interests: **3D Vision** · **Generative Models** · **Adversarial Robustness** · **Physical AI**
 
 <br />
 
