@@ -89,13 +89,23 @@ Interests: **3D Vision** · **Generative Models** · **Adversarial Robustness** 
 ## Core Stack
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Cpytorch%2Copencv%2Cdocker%2Caws%2Cterraform%2Cgithubactions&amp;theme=dark&amp;perline=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Cpytorch%2Copencv%2Cdocker%2Caws%2Cterraform%2Cgithubactions&amp;theme=light&amp;perline=8" />
-    <img src="https://skillicons.dev/icons?i=python%2Ccpp%2Cpytorch%2Copencv%2Cdocker%2Caws%2Cterraform%2Cgithubactions&amp;theme=dark&amp;perline=8" alt="Core stack icons" />
-  </picture>
-  <br />
-  <sub>also CUDA · Hugging Face · Linux · Git</sub>
+  <b>Research</b><br />
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&amp;logo=python&amp;logoColor=4B8BBE" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-161B22?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=659AD2" alt="C++" />
+  <img src="https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&amp;logo=pytorch&amp;logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/CUDA-161B22?style=for-the-badge&amp;logo=nvidia&amp;logoColor=76B900" alt="CUDA" />
+  <img src="https://img.shields.io/badge/Hugging_Face-161B22?style=for-the-badge&amp;logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&amp;logo=opencv&amp;logoColor=7C6CF6" alt="OpenCV" />
+</p>
+
+<p align="center">
+  <b>Systems</b><br />
+  <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/AWS-161B22?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/Terraform-161B22?style=for-the-badge&amp;logo=terraform&amp;logoColor=A78BFA" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&amp;logo=githubactions&amp;logoColor=38BDF8" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git" />
 </p>
 
 <br />
