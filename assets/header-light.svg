@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Yeo Unhyeok — Undergraduate AI Researcher">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Yeo Unhyeok — Undergraduate AI Researcher">
   <defs>
     <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="56%" stop-color="#f8fafc"/>
       <stop offset="100%" stop-color="#eef2ff"/>
     </linearGradient>
     <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -10,37 +10,46 @@
       <stop offset="55%" stop-color="#4f46e5"/>
       <stop offset="100%" stop-color="#0891b2"/>
     </linearGradient>
-    <radialGradient id="glow-light" cx="85%" cy="48%" r="42%">
+    <radialGradient id="glow-light" cx="82%" cy="50%" r="44%">
       <stop offset="0%" stop-color="#6366f1" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#cbd5e1" stroke-width="0.6" stroke-opacity="0.45"/>
+    <pattern id="grid-light" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#cbd5e1" stroke-width="0.6" stroke-opacity="0.45"/>
     </pattern>
   </defs>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="18" fill="url(#bg-light)" stroke="#e2e8f0" stroke-width="1.5"/>
-  <rect x="1" y="1" width="1198" height="238" rx="18" fill="url(#grid-light)"/>
-  <rect x="1" y="1" width="1198" height="238" rx="18" fill="url(#glow-light)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="248.5" rx="18" fill="url(#bg-light)" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="248" rx="18" fill="url(#grid-light)"/>
+  <rect x="1" y="1" width="1198" height="248" rx="18" fill="url(#glow-light)"/>
 
-  <!-- Minimal wireframe cube motif (3D Vision) -->
-  <g transform="translate(970, 120)" fill="none" stroke="url(#accent-light)" stroke-width="1.4" stroke-opacity="0.55">
-    <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29"/>
-    <polyline points="-50,-29 0,0 50,-29"/>
-    <line x1="0" y1="0" x2="0" y2="58"/>
-    <polygon points="0,-32 28,-16 28,16 0,32 -28,16 -28,-16" stroke-opacity="0.32" stroke-dasharray="4 4"/>
-    <circle cx="0" cy="-58" r="3" fill="#2563eb" stroke="none"/>
-    <circle cx="50" cy="-29" r="2.5" fill="#4f46e5" stroke="none"/>
-    <circle cx="-50" cy="29" r="2.5" fill="#0891b2" stroke="none"/>
-    <circle cx="0" cy="0" r="3" fill="#4f46e5" stroke="none"/>
-    <circle cx="50" cy="29" r="2.5" fill="#0284c7" stroke="none"/>
+  <!-- Subtle 3D Vision wireframe cube + gentle vertex pulse -->
+  <g transform="translate(972, 125)" fill="none" stroke="url(#accent-light)" stroke-width="1.5" stroke-opacity="0.62">
+    <animateTransform attributeName="transform" type="translate" values="972,125; 972,119; 972,125" dur="7s" repeatCount="indefinite"/>
+    <polygon points="0,-64 56,-32 56,32 0,64 -56,32 -56,-32"/>
+    <polyline points="-56,-32 0,0 56,-32"/>
+    <line x1="0" y1="0" x2="0" y2="64"/>
+    <polygon points="0,-35 30,-17 30,17 0,35 -30,17 -30,-17" stroke-opacity="0.34" stroke-dasharray="4 4"/>
+    <line x1="0" y1="-64" x2="0" y2="-35" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+    <line x1="56" y1="32" x2="30" y2="17" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+    <line x1="-56" y1="32" x2="-30" y2="17" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+    <circle cx="0" cy="-64" r="3.2" fill="#2563eb" stroke="none">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="56" cy="-32" r="2.8" fill="#4f46e5" stroke="none"/>
+    <circle cx="-56" cy="32" r="2.8" fill="#0891b2" stroke="none">
+      <animate attributeName="opacity" values="1;0.55;1" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.6" fill="#4f46e5" stroke="none"/>
+    <circle cx="56" cy="32" r="2.8" fill="#0284c7" stroke="none"/>
+    <circle cx="-56" cy="-32" r="2.5" fill="#2563eb" stroke="none" opacity="0.7"/>
   </g>
 
   <!-- Subtle accent bar -->
-  <rect x="64" y="54" width="52" height="4" rx="2" fill="url(#accent-light)"/>
+  <rect x="68" y="54" width="60" height="4" rx="2" fill="url(#accent-light)"/>
 
   <!-- Main Typography -->
-  <text x="64" y="114" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-0.8">Yeo Unhyeok</text>
-  <text x="66" y="152" fill="#4338ca" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, 'Apple SD Gothic Neo', sans-serif" font-size="21" font-weight="600" letter-spacing="0.2">여운혁  ·  Undergraduate AI Researcher</text>
-  <text x="66" y="188" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.4">3D Vision   ·   Adversarial Robustness   ·   Physical AI</text>
+  <text x="68" y="122" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1">Yeo Unhyeok</text>
+  <text x="70" y="162" fill="#4338ca" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, 'Apple SD Gothic Neo', sans-serif" font-size="22" font-weight="600" letter-spacing="0.2">여운혁  ·  Undergraduate AI Researcher</text>
+  <text x="70" y="198" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.4">Visual Intelligence Lab.  ·  Hansung Univ.</text>
 </svg>
