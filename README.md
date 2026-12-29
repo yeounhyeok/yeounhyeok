@@ -43,10 +43,10 @@ Interests: **3D Vision** · **Generative Models** · **Adversarial Robustness** 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>Face Guard AI <sub>· Private</sub></h3>
-      <p>딥페이크 악용 방지(압축·축소 후 신원 보호) 연구 및 로컬 앱 프로토타입.</p>
+      <h3><a href="https://github.com/hansung-capstone-team-4-api/FaceGuard">Face Guard AI</a> <sub>· <a href="https://github.com/hansung-capstone-team-4-api/FaceGuard/releases">App</a></sub></h3>
+      <p>딥페이크 악용 방지(압축·축소 후 신원 보호) 연구 및 로컬 앱.</p>
       <p><b>Role:</b> 학습 파이프라인 · 생성기 학습·변환 · 배포<br />
-      <code>HSP 우수상</code> · <code>캡스톤 1위</code> · <i>repo link soon</i></p>
+      <code>HSP 우수상</code> · <code>캡스톤 1위</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/donghee-ai/PAI">PAI</a> <sub>· Physical AI</sub></h3>
