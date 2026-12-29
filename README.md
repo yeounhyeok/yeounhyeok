@@ -70,7 +70,8 @@ Advisor: **Prof. Heeseok Oh** · B.S. in AI Applications *(2023–)* · GPA **4.
 | **2026** | **우수상** | 2026 대학연합 HSP 경진대회 · Team **A.P.I** *(Face Guard AI)* |
 | **2026** | **1위** | 기업연계 AI캡스톤디자인 *(Face Guard AI)* |
 | **2026** | **Top ~7% (19 / 261)** | [AI·SW중심대학 디지털 경진대회 AI부문](https://dacon.io/competitions/official/236694/leaderboard) · [Code](https://github.com/YONGJI04/2026-sw-univ-competition-ai) |
-| **2026** | **단대최우수장학금** | 2023 우수한성역량장학금 |
+| **2026** | **단대최우수장학금** | 한성대학교 · 전액 성적장학금 *(단대 1등)* |
+| **2023** | **우수한성역량장학금** | 한성대학교 |
 | **2021** | **특별상** | [공개SW 개발자대회 학생부문](https://github.com/yeounhyeok/FacialRecognition-for-AutoClassroom) |
 
 <br />
