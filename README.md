@@ -50,8 +50,10 @@ Advisor: **Prof. Heeseok Oh** · B.S. in AI Applications *(2023–)* · GPA **4.
     <td width="50%" valign="top">
       <h3><a href="https://github.com/HSU-Applied-AI/hsutaxi">이어부기 (hsutaxi)</a> <sub>· <a href="https://hsutaxi.site">Live</a></sub></h3>
       <p>한성대 택시비 매칭 플랫폼 <i>(2026-12-29 기준)</i><br />
-      <b>591명 · 298건(약 620만 원) · API 12.97만 · 5xx/429 0 · $0.288</b></p>
-      <p><b>Role:</b> Terraform · OIDC 3분 CI/CD · CloudFront 캐시 · 대기 화면</p>
+      <b>608명</b> (재학생 404 · 선배 204) · <b>매칭 314건 (약 644만 원)</b><br />
+      송금 완료 285건 (약 582만 원)</p>
+      <p><b>Role:</b> Terraform · OIDC 3분 CI/CD · CloudFront 캐시 · 대기 화면<br />
+      <sub>AWS 운영 지표: 5xx/429 0건 · $0.288 (12.97만 호출 기준)</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/yeounhyeok/sudoku-grpo-slm">sudoku-grpo-slm</a> <sub>· LLM RL</sub></h3>
