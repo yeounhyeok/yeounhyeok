@@ -89,9 +89,9 @@ Advisor: **Prof. Heeseok Oh** · B.S. in AI Applications *(2023–)* · GPA **4.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cpp,pytorch,opencv,docker,aws,terraform,githubactions&amp;theme=dark&amp;perline=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cpp,pytorch,opencv,docker,aws,terraform,githubactions&amp;theme=light&amp;perline=8" />
-    <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,opencv,docker,aws,terraform,githubactions&amp;theme=dark&amp;perline=8" alt="Core stack icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Cpytorch%2Copencv%2Cdocker%2Caws%2Cterraform%2Cgithubactions&amp;theme=dark&amp;perline=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ccpp%2Cpytorch%2Copencv%2Cdocker%2Caws%2Cterraform%2Cgithubactions&amp;theme=light&amp;perline=8" />
+    <img src="https://skillicons.dev/icons?i=python%2Ccpp%2Cpytorch%2Copencv%2Cdocker%2Caws%2Cterraform%2Cgithubactions&amp;theme=dark&amp;perline=8" alt="Core stack icons" />
   </picture>
   <br />
   <sub>also CUDA · Hugging Face · Linux · Git</sub>
@@ -127,8 +127,8 @@ Advisor: **Prof. Heeseok Oh** · B.S. in AI Applications *(2023–)* · GPA **4.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1e3a8a,100:0e7490&amp;height=88&amp;section=footer" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:e0e7ff,50:93c5fd,100:67e8f9&amp;height=88&amp;section=footer" />
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1e3a8a,100:0e7490&amp;height=88&amp;section=footer" alt="" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a%2C50:1e3a8a%2C100:0e7490&amp;height=88&amp;section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:e0e7ff%2C50:93c5fd%2C100:67e8f9&amp;height=88&amp;section=footer" />
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a%2C50:1e3a8a%2C100:0e7490&amp;height=88&amp;section=footer" alt="" />
   </picture>
 </p>
